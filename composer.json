@@ -1,0 +1,19 @@
+{
+    "name": "ngodingnow/belajar-composer-library",
+    "description": "Belajar composer library",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Ngodingnow\\BelajarComposerLibrary\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "dhanhamdan",
+            "email": "hamdanyp97@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    }
+}
